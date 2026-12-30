@@ -1,0 +1,25 @@
+[
+ {
+  "accuracy": 0.95452,
+  "precision": 0.8991074893286768,
+  "recall": 0.8230905861456483,
+  "f1": 0.8594213649851632,
+  "fpr": 0.018770304415834438,
+  "train_acc": 0.9559,
+  "mia_auc": 0.49778754999999997,
+  "mia_balanced_acc": 0.5017,
+  "mia_tpr_at_1pct_fpr": 0.009778357235984355,
+  "clipping": "flat_manual",
+  "target_eps": 1.0,
+  "spent_eps": 0.9991110385406179,
+  "seed": 0,
+  "sigma_total": 2.03125,
+  "sigma_T": 2.03125,
+  "sigma_H": null,
+  "final_clip": 1.0,
+  "mean_clip_last10pct": 1.0,
+  "min_clip": null,
+  "max_clip": null,
+  "normalized_by_c": false
+ }
+]
