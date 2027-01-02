@@ -19,3 +19,6 @@ Deltas (`dAcc`, `dF1`) are relative to the non-private MLP baseline (`acc=0.9759
   - eps=10: acc=0.9579 (dAcc=-0.0180), f1=0.8722 (dF1=-0.0569), mia_auc=0.499, spent_eps=9.99, min_clip=5.74e-10
 
 Takeaway: `flat` leads overall, `flat_manual` validates the custom loop, and dynamic clipping (`dc_p`/`dc_e`) suffers severe collapse at eps=1 but rebounds to rival `flat` (and edge `per_layer` at eps=10) at higher budgets.
+#### DC-SGD Failure Mode Snapshot ($\varepsilon = 1$, seed=0)
+- **Before fix (paper-faithful, unnormalized):** `dc_p` and `dc_e` collapsed to predicting "benign" for all flows (`acc=0.8311`, `f1=0.0000`).
+- **After fix (`normalized_by_c=1`):** `dc_p` recovered to `acc=0.9236, f1=0.7082` (`min_clip=7.11e-10`); `dc_e` recovered to `acc=0.9235, f1=0.7079` (`min_clip=1e-10`). Still trails `flat` (`acc=0.9543, f1=0.8588`).
